@@ -117,3 +117,6 @@ python import_data.py
 ```
 
 This creates or refreshes `database/sales.db`, loads the `sales` table, and prints the imported row count and a five-row sample. To execute the SQL scripts, open `database/sales.db` with a SQLite client (for example, the SQLite CLI or a SQLite extension for VS Code) and execute the scripts in `sql/` in order. The scripts use SQLite-compatible SQL.
+
+# Author - SAHANAA M R
+Developed as a part of SkillNexis Internship
